@@ -8,6 +8,10 @@
 
 # Claude Ads
 
+<!-- yarkr:badges:start -->
+[![Indexed on Yarkr](https://api.yarkr.com/functions/v1/api/api/v1/badges/repos/Hainrixz/claude-ads/version.svg)](https://yarkr.com/arks/hainrixz/claude-ads)
+<!-- yarkr:badges:end -->
+
 > A free Claude Code skill that turns Claude into your in-house paid-ads team — audits, plans, scores, reports.
 
 [![Website](https://img.shields.io/badge/web-tododeia.com-1f6feb)](https://tododeia.com)
@@ -70,6 +74,40 @@ Already set up? You can also skip straight to:
 ```
 
 ---
+
+<!-- yarkr:install:start -->
+## Install with Yarkr
+
+This repo is indexed on [Yarkr](https://yarkr.com/arks/hainrixz/claude-ads) as the ark [hainrixz/claude-ads](https://yarkr.com/arks/hainrixz/claude-ads), so its skills install into Claude Code, Codex, Cursor and other agent harnesses with one command.
+
+### CLI
+
+Install the whole ark, which Yarkr keeps equal to this repo:
+
+```bash
+npx yarkr-cli sync hainrixz/claude-ads
+```
+
+Or add individual skills:
+
+```bash
+npx yarkr-cli add skill:hainrixz/claude-ads/ads
+npx yarkr-cli add skill:hainrixz/claude-ads/ads-audit
+npx yarkr-cli add skill:hainrixz/claude-ads/ads-budget
+```
+
+No Node.js? `curl -fsSL https://yarkr.com/install.sh | sh` (macOS, Linux) or `irm https://yarkr.com/install.ps1 | iex` (Windows PowerShell) installs `yarkr` as a standalone binary; then type `yarkr` in place of `npx yarkr-cli`.
+
+### MCP
+
+Connect your agent to the ark over MCP:
+
+```bash
+npx yarkr-cli mcp add hainrixz/claude-ads
+```
+
+Or point any MCP client at `https://api.yarkr.com/functions/v1/api/mcp/o/hainrixz/claude-ads`.
+<!-- yarkr:install:end -->
 
 ## How it works
 
